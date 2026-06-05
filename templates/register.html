@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+
+<title>Register</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+/* ===== BACKGROUND SAME AS LOGIN ===== */
+
+body{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("/static/images/forensic_bg.jpg");
+
+background-size:cover;
+background-position:center;
+
+}
+
+/* ===== CARD ===== */
+
+.card{
+
+width:420px;
+padding:40px;
+
+border-radius:20px;
+
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(15px);
+
+box-shadow:0 20px 40px rgba(0,0,0,0.6);
+
+color:white;
+text-align:center;
+
+}
+
+/* ===== TITLE ===== */
+
+.card h1{
+margin-bottom:10px;
+font-size:34px;
+}
+
+.card p{
+margin-bottom:25px;
+opacity:0.8;
+}
+
+/* ===== INPUT ===== */
+
+input{
+
+width:100%;
+padding:14px;
+
+margin:12px 0;
+
+border:none;
+border-radius:8px;
+
+background:rgba(255,255,255,0.2);
+color:white;
+
+outline:none;
+
+}
+
+input::placeholder{
+color:#ddd;
+}
+
+/* ===== BUTTON ===== */
+
+button{
+
+width:100%;
+padding:14px;
+
+margin-top:15px;
+
+border:none;
+border-radius:8px;
+
+background:linear-gradient(45deg,#00d2ff,#3a7bd5);
+
+font-size:16px;
+font-weight:bold;
+
+cursor:pointer;
+
+}
+
+/* ===== LINK ===== */
+
+.link{
+margin-top:18px;
+}
+
+.link a{
+color:#00d2ff;
+text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Criminal Identification</h1>
+<p>Create Account</p>
+
+<form method="POST" action="/register">
+
+<input type="text" name="username" placeholder="Username">
+
+<input type="email" name="email" placeholder="Email Address">
+
+<input type="password" name="password" placeholder="Password">
+
+<button type="submit">Register</button>
+
+</form>
+
+<div class="link">
+Already registered? <a href="/">Login</a>
+</div>
+
+</div>
+
+</body>
+</html>

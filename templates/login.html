@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login | Criminal Identification System</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+
+background:
+linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+url("/static/images/forensic_bg.jpg");
+
+background-size:cover;
+background-position:center;
+
+font-family:Arial, sans-serif;
+
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+
+/* Glass Login Box */
+
+.box{
+
+width:360px;
+
+background:rgba(255,255,255,0.15);
+
+backdrop-filter:blur(12px);
+
+border-radius:15px;
+
+padding:35px;
+
+box-shadow:0 0 30px rgba(0,0,0,0.8);
+
+color:white;
+}
+
+
+h1{
+
+text-align:center;
+font-size:22px;
+margin-bottom:5px;
+letter-spacing:1px;
+
+}
+
+h2{
+
+text-align:center;
+margin-bottom:25px;
+font-weight:normal;
+font-size:16px;
+color:#ddd;
+
+}
+
+
+/* Input Fields */
+
+input{
+
+width:100%;
+padding:12px;
+margin:10px 0;
+
+background:rgba(255,255,255,0.2);
+border:none;
+
+border-radius:8px;
+
+color:white;
+font-size:15px;
+
+}
+
+input::placeholder{
+color:#ddd;
+}
+
+input:focus{
+outline:none;
+background:rgba(255,255,255,0.35);
+}
+
+
+/* Login Button */
+
+button{
+
+width:100%;
+padding:12px;
+
+background:#00c6ff;
+
+border:none;
+
+border-radius:8px;
+
+color:black;
+
+font-weight:bold;
+
+cursor:pointer;
+
+margin-top:12px;
+
+transition:0.3s;
+
+}
+
+button:hover{
+
+background:#00f2fe;
+transform:scale(1.03);
+
+}
+
+
+/* Error Message */
+
+.msg{
+color:#ff7676;
+text-align:center;
+margin-bottom:10px;
+}
+
+
+/* Links */
+
+p{
+text-align:center;
+margin-top:18px;
+}
+
+a{
+color:#00f2fe;
+text-decoration:none;
+}
+
+a:hover{
+text-decoration:underline;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>Criminal Identification</h1>
+<h2>Voice Based Forensic Sketch System</h2>
+
+{% with messages = get_flashed_messages() %}
+{% if messages %}
+
+<div class="msg">{{ messages[0] }}</div>
+{% endif %}
+{% endwith %}
+
+<form method="post">
+
+<input name="username" placeholder="Username" required>
+
+<input type="password" name="password" placeholder="Password" required>
+
+<button type="submit">Login</button>
+
+</form>
+
+<p>New user? <a href="/register">Create Account</a></p>
+
+</div>
+
+</body>
+</html>
